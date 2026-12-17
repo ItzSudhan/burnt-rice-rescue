@@ -3,8 +3,8 @@ import os
 
 LIMIT = 280
 
-ENTRY = """1. Heat off, lid off. Sit the pot in 2 cm of cold sink water for 1 minute. Don't stir.
-2. Spoon the top rice into a wide bowl, stopping 2 cm above the dark layer. Leave smoky grains.
+ENTRY = """1. Heat off, lid off. Sit the pot in 2 cm of cold sink water for 1 min. Don't stir.
+2. Gently spoon the top rice into a wide bowl, stopping 2 cm above the dark layer. Leave smoky grains.
 3. Fork-fluff, top with a slice of bread and a dry towel for 5 minutes, then bin the bread.
 """
 
