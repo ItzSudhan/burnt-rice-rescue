@@ -3,9 +3,9 @@ import os
 
 LIMIT = 280
 
-ENTRY = """1. Turn off the heat and don't stir.
-2. Spoon the top rice into a clean bowl, stopping well above the dark layer.
-3. Fluff it with a fork and cover with a towel for 5 minutes.
+ENTRY = """1. Heat off, lid off. Sit the pot in 2 cm of cold sink water for 1 minute. Don't stir.
+2. Spoon the top rice into a wide bowl, stopping 2 cm above the dark layer. Leave any that smells smoky.
+3. Fluff with a fork, steam it uncovered 2 minutes, then cover with a dry towel.
 """
 
 
